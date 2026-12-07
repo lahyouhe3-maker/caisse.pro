@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Caisse Pro Citaq H10</title>
+  <style>
+    body { font-family: sans-serif; padding: 24px; background: #f5f7fa; color: #1f2937; }
+    .card { background: #fff; padding: 24px; border-radius: 12px; max-width: 520px; margin: 40px auto; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+    button { padding: 14px 20px; font-size: 16px; border: 0; border-radius: 8px; background: #2563eb; color: #fff; cursor: pointer; margin-right: 10px; }
+    pre { background: #f3f4f6; padding: 12px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Caisse Pro - Pont Citaq H10</h2>
+    <p>Remplacez ce fichier <code>app/src/main/assets/caisse.html</code> par votre fichier <code>caisse_android_pos_android5.html</code> renomme en <code>caisse.html</code> avant de compiler l'APK.</p>
+    <pre id="receiptPreview">      CAISSE PRO
+   Test Citaq H10
+----------------------
+1x Cafe Creme    14.00
+----------------------
+TOTAL TTC:    14.00 DH
+Merci de votre visite!</pre>
+    <button onclick="window.print()">Tester l'impression</button>
+    <button onclick="if(window.AndroidPOS) window.AndroidPOS.openCashDrawer()">Ouvrir tiroir</button>
+  </div>
+</body>
+</html>
